@@ -147,7 +147,7 @@ jobs:
           force: false
       - name: Comment with the preview link
         if: github.event.action != 'closed'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: pr-preview
           message: |
@@ -169,7 +169,7 @@ jobs:
           force: false
       - name: Comment that the preview was removed
         if: github.event.action == 'closed'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: pr-preview
           message: Preview removed because the pull request was closed.
